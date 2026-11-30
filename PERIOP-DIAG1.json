@@ -1,0 +1,1112 @@
+{
+ "format": "exampad-import-v1",
+ "exam_code": "PERIOP-DIAG1",
+ "title": "Perioperative Nursing",
+ "subtitle": "",
+ "subject_name": "Medical-Surgical Nursing",
+ "time_limit_seconds": 3600,
+ "review_style": "rightwrong",
+ "source": "PERIOP-DIAG1_Faculty_Copy.docx",
+ "items": [
+  {
+   "n": 1,
+   "situation_label": "Situation 1",
+   "scenario": "Lolo Ben, 68, a retired tricycle driver, is seen at the presurgical clinic of a hospital two weeks before an open repair of a simple inguinal hernia. Nurse Tess completes his preoperative assessment.",
+   "stem": "While reviewing his medicines, Lolo Ben says he takes ginkgo capsules daily \"para sa memorya\" and garlic tablets \"para sa altapresyon.\" Which instruction should Nurse Tess anticipate?",
+   "choices": [
+    "Continue both herbal products because they are plant-based and mild",
+    "Take both herbal products with a sip of water on surgery morning",
+    "Replace both herbal products with daily aspirin until the operation",
+    "Stop both herbal products before surgery as the surgeon directs"
+   ],
+   "correct": "D",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: Ginkgo and garlic both inhibit platelet function and can increase bleeding during and after surgery. Herbal products that affect clotting are usually stopped about 2 weeks before elective surgery, following the surgeon's or anesthesiologist's instruction.\nWhy not A: Any product that affects clotting is reviewed and usually held before surgery. Ginkgo and garlic both prolong bleeding, so continuing them adds surgical risk.\nWhy not B: The sip-of-water rule applies only to ordered maintenance drugs, not to supplements that raise bleeding risk.\nWhy not C: Aspirin is itself an antiplatelet drug; substituting it keeps the bleeding risk.",
+   "why": [
+    "Any product that affects clotting is reviewed and usually held before surgery. Ginkgo and garlic both prolong bleeding, so continuing them adds surgical risk.",
+    "The sip-of-water rule applies only to ordered maintenance drugs, not to supplements that raise bleeding risk.",
+    "Aspirin is itself an antiplatelet drug; substituting it keeps the bleeding risk.",
+    "Ginkgo and garlic both inhibit platelet function and can increase bleeding during and after surgery. Herbal products that affect clotting are usually stopped about 2 weeks before elective surgery, following the surgeon's or anesthesiologist's instruction."
+   ]
+  },
+  {
+   "n": 2,
+   "situation_label": "Situation 1",
+   "scenario": "Lolo Ben, 68, a retired tricycle driver, is seen at the presurgical clinic of a hospital two weeks before an open repair of a simple inguinal hernia. Nurse Tess completes his preoperative assessment.",
+   "stem": "Lolo Ben takes furosemide every morning for hypertension. His preoperative serum potassium is 3.0 mmol/L. Which action should Nurse Tess take?",
+   "choices": [
+    "Document the value as expected for his age and continue",
+    "Give his morning furosemide on surgery day to control blood pressure",
+    "Report the result to the surgeon before the operation proceeds",
+    "Encourage a banana with breakfast on the morning of surgery"
+   ],
+   "correct": "C",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Analyzing",
+   "rationale": "Why it is correct: Normal serum potassium is 3.5–5.0 mmol/L. Hypokalemia increases the risk of dysrhythmias under anesthesia and can prolong the effect of muscle relaxants, so it is reported and usually corrected before elective surgery.\nWhy not A: Low potassium is not a normal finding of aging; it is a reportable abnormality.\nWhy not B: An abnormal electrolyte that threatens cardiac rhythm under anesthesia is reported before anything proceeds. Another furosemide dose would push his potassium even lower.\nWhy not D: Food on the morning of surgery breaks NPO, and diet is far too slow to correct the deficit.",
+   "why": [
+    "Low potassium is not a normal finding of aging; it is a reportable abnormality.",
+    "An abnormal electrolyte that threatens cardiac rhythm under anesthesia is reported before anything proceeds. Another furosemide dose would push his potassium even lower.",
+    "Normal serum potassium is 3.5–5.0 mmol/L. Hypokalemia increases the risk of dysrhythmias under anesthesia and can prolong the effect of muscle relaxants, so it is reported and usually corrected before elective surgery.",
+    "Food on the morning of surgery breaks NPO, and diet is far too slow to correct the deficit."
+   ]
+  },
+  {
+   "n": 3,
+   "situation_label": "Situation 1",
+   "scenario": "Lolo Ben, 68, a retired tricycle driver, is seen at the presurgical clinic of a hospital two weeks before an open repair of a simple inguinal hernia. Nurse Tess completes his preoperative assessment.",
+   "stem": "Lolo Ben shares that his younger brother once \"nilagnat nang sobrang taas at naninigas ang buong katawan\" during an operation and was rushed to the ICU. What should Nurse Tess do?",
+   "choices": [
+    "Plan to give an antipyretic before he is transported to the OR",
+    "Reassure him that reactions during surgery are not inherited",
+    "Advise him to request local anesthesia directly from the surgeon",
+    "Inform the anesthesia provider of this family history before surgery"
+   ],
+   "correct": "D",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Analyzing",
+   "rationale": "Why it is correct: High fever with generalized rigidity in a relative during anesthesia suggests malignant hyperthermia, an inherited (autosomal dominant) muscle disorder triggered by volatile inhalation agents and succinylcholine. The anesthesia provider must know so that a trigger-free anesthetic is planned and dantrolene is ready.\nWhy not A: This reaction is a hypermetabolic crisis of skeletal muscle, not a fever from infection, and antipyretics do not prevent it. Only a trigger-free anesthetic with dantrolene on hand protects him, and that requires informing anesthesia.\nWhy not B: This is false reassurance; the disorder is inherited.\nWhy not C: The anesthetic plan belongs to the anesthesia team once they have full information; the nurse communicates the risk instead of redirecting the client.",
+   "why": [
+    "This reaction is a hypermetabolic crisis of skeletal muscle, not a fever from infection, and antipyretics do not prevent it. Only a trigger-free anesthetic with dantrolene on hand protects him, and that requires informing anesthesia.",
+    "This is false reassurance; the disorder is inherited.",
+    "The anesthetic plan belongs to the anesthesia team once they have full information; the nurse communicates the risk instead of redirecting the client.",
+    "High fever with generalized rigidity in a relative during anesthesia suggests malignant hyperthermia, an inherited (autosomal dominant) muscle disorder triggered by volatile inhalation agents and succinylcholine. The anesthesia provider must know so that a trigger-free anesthetic is planned and dantrolene is ready."
+   ]
+  },
+  {
+   "n": 4,
+   "situation_label": "Situation 1",
+   "scenario": "Lolo Ben, 68, a retired tricycle driver, is seen at the presurgical clinic of a hospital two weeks before an open repair of a simple inguinal hernia. Nurse Tess completes his preoperative assessment.",
+   "stem": "The surgeon explains that the repair will improve Lolo Ben's comfort and can be scheduled at a convenient time, since a delay would not threaten his health. Nurse Tess classifies this surgery by urgency as:",
+   "choices": [
+    "Optional",
+    "Required",
+    "Elective",
+    "Urgent"
+   ],
+   "correct": "C",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Remembering",
+   "rationale": "Why it is correct: Elective surgery is performed for the client's well-being, and failure to have it is not catastrophic (e.g., simple hernia repair, scar revision).\nWhy not A: Optional surgery is requested by the client, often for cosmetic reasons.\nWhy not B: Required surgery is needed within weeks to months (e.g., enlarged prostate, cataract), while delaying elective surgery causes no serious harm. The surgeon stated that delay would not threaten his health.\nWhy not D: Urgent surgery is done within 24–30 hours (e.g., acute gallbladder infection, kidney stones).",
+   "why": [
+    "Optional surgery is requested by the client, often for cosmetic reasons.",
+    "Required surgery is needed within weeks to months (e.g., enlarged prostate, cataract), while delaying elective surgery causes no serious harm. The surgeon stated that delay would not threaten his health.",
+    "Elective surgery is performed for the client's well-being, and failure to have it is not catastrophic (e.g., simple hernia repair, scar revision).",
+    "Urgent surgery is done within 24–30 hours (e.g., acute gallbladder infection, kidney stones)."
+   ]
+  },
+  {
+   "n": 5,
+   "situation_label": "Situation 1",
+   "scenario": "Lolo Ben, 68, a retired tricycle driver, is seen at the presurgical clinic of a hospital two weeks before an open repair of a simple inguinal hernia. Nurse Tess completes his preoperative assessment.",
+   "stem": "Nurse Tess teaches Lolo Ben to use an incentive spirometer. Which return demonstration shows correct technique?",
+   "choices": [
+    "Inhales slowly and deeply through the mouthpiece, then holds about 3 seconds",
+    "Exhales forcefully into the mouthpiece until the indicator reaches the top",
+    "Inhales in short, quick bursts so the indicator rises as fast as possible",
+    "Breathes normally through the mouthpiece for one full minute each morning"
+   ],
+   "correct": "A",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: Incentive spirometry uses sustained maximal inspiration: a slow, deep breath held about 3 seconds opens collapsed alveoli and prevents atelectasis. It is usually repeated about 10 times every hour while awake.\nWhy not B: The incentive spirometer works on inspiration; the client breathes in, not out. Forceful exhalation does not reopen collapsed alveoli.\nWhy not C: Rapid, short breaths create turbulent flow and poor alveolar expansion.\nWhy not D: Normal tidal breathing once a day does not expand the lung bases.",
+   "why": [
+    "Incentive spirometry uses sustained maximal inspiration: a slow, deep breath held about 3 seconds opens collapsed alveoli and prevents atelectasis. It is usually repeated about 10 times every hour while awake.",
+    "The incentive spirometer works on inspiration; the client breathes in, not out. Forceful exhalation does not reopen collapsed alveoli.",
+    "Rapid, short breaths create turbulent flow and poor alveolar expansion.",
+    "Normal tidal breathing once a day does not expand the lung bases."
+   ]
+  },
+  {
+   "n": 6,
+   "situation_label": "Situation 2",
+   "scenario": "Ate Joy, 29, a call-center agent, is scheduled for a diagnostic laparoscopy with possible removal of an ovarian cyst. Nurse Mae prepares her on the surgical ward of a hospital on the morning of surgery.",
+   "stem": "Fifteen minutes after Nurse Mae gives the ordered IV midazolam, she discovers that Ate Joy's surgical consent form has not been signed. Which action is most appropriate?",
+   "choices": [
+    "Have Ate Joy sign at once while she is still awake and talking",
+    "Ask Ate Joy's husband to sign the form on her behalf",
+    "Notify the surgeon that she cannot validly sign the form now",
+    "Send her to the OR and have the form signed in the PACU"
+   ],
+   "correct": "C",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Analyzing",
+   "rationale": "Why it is correct: Consent signed after a sedative or opioid is not valid, because the client may not fully understand or decide freely. The surgeon, who obtains consent, must be notified; surgery may need to wait until the drug wears off.\nWhy not A: Being awake and talking does not mean a sedated client can give informed consent.\nWhy not B: A competent adult gives her own consent; a substitute signs only for a minor or a client who is legally incompetent. Ate Joy's sedation is temporary, so the right step is to notify the surgeon, not to transfer her right to someone else.\nWhy not D: Consent must be obtained before surgery, never after.",
+   "why": [
+    "Being awake and talking does not mean a sedated client can give informed consent.",
+    "A competent adult gives her own consent; a substitute signs only for a minor or a client who is legally incompetent. Ate Joy's sedation is temporary, so the right step is to notify the surgeon, not to transfer her right to someone else.",
+    "Consent signed after a sedative or opioid is not valid, because the client may not fully understand or decide freely. The surgeon, who obtains consent, must be notified; surgery may need to wait until the drug wears off.",
+    "Consent must be obtained before surgery, never after."
+   ]
+  },
+  {
+   "n": 7,
+   "situation_label": "Situation 2",
+   "scenario": "Ate Joy, 29, a call-center agent, is scheduled for a diagnostic laparoscopy with possible removal of an ovarian cyst. Nurse Mae prepares her on the surgical ward of a hospital on the morning of surgery.",
+   "stem": "When Nurse Mae signs a surgical consent form as witness, her signature primarily attests that she:",
+   "choices": [
+    "accepts legal responsibility for the outcome of the operation",
+    "judged the procedure to be the best option for the client",
+    "explained the risks and alternatives of the planned procedure",
+    "saw the client sign voluntarily and confirmed her identity"
+   ],
+   "correct": "D",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Understanding",
+   "rationale": "Why it is correct: The witness attests that the person signing is the client and that the signature was given voluntarily. Explaining risks, benefits, and alternatives is the surgeon's legal duty.\nWhy not A: Witnessing a signature does not make the nurse liable for the surgical outcome.\nWhy not B: Choosing the procedure is a decision between the surgeon and the client.\nWhy not C: Disclosure of risks, benefits, and alternatives is the surgeon's responsibility. If the client lacks this information, the nurse notifies the surgeon rather than providing it.",
+   "why": [
+    "Witnessing a signature does not make the nurse liable for the surgical outcome.",
+    "Choosing the procedure is a decision between the surgeon and the client.",
+    "Disclosure of risks, benefits, and alternatives is the surgeon's responsibility. If the client lacks this information, the nurse notifies the surgeon rather than providing it.",
+    "The witness attests that the person signing is the client and that the signature was given voluntarily. Explaining risks, benefits, and alternatives is the surgeon's legal duty."
+   ]
+  },
+  {
+   "n": 8,
+   "situation_label": "Situation 2",
+   "scenario": "Ate Joy, 29, a call-center agent, is scheduled for a diagnostic laparoscopy with possible removal of an ovarian cyst. Nurse Mae prepares her on the surgical ward of a hospital on the morning of surgery.",
+   "stem": "On the preoperative checklist, Nurse Mae removes Ate Joy's dark nail polish. The main reason is to:",
+   "choices": [
+    "avoid a reaction between the polish and the skin antiseptic",
+    "allow accurate oximeter readings and assessment of nail-bed color",
+    "reduce the bacteria carried on the hands into the sterile field",
+    "prevent burns from the electrosurgical unit at the fingertips"
+   ],
+   "correct": "B",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Understanding",
+   "rationale": "Why it is correct: Dark polish blocks the light used by the pulse oximeter and hides nail-bed color and capillary refill, which are used to detect hypoxia and poor perfusion during and after surgery.\nWhy not A: A reaction with antiseptic is not the basis for this checklist item.\nWhy not C: The client's hands are not part of the sterile field.\nWhy not D: The concern with polish is that it blocks light and hides color, not that it conducts current. Electrosurgical burns come from metal contact and poor pad placement, not from nail polish.",
+   "why": [
+    "A reaction with antiseptic is not the basis for this checklist item.",
+    "Dark polish blocks the light used by the pulse oximeter and hides nail-bed color and capillary refill, which are used to detect hypoxia and poor perfusion during and after surgery.",
+    "The client's hands are not part of the sterile field.",
+    "The concern with polish is that it blocks light and hides color, not that it conducts current. Electrosurgical burns come from metal contact and poor pad placement, not from nail polish."
+   ]
+  },
+  {
+   "n": 9,
+   "situation_label": "Situation 2",
+   "scenario": "Ate Joy, 29, a call-center agent, is scheduled for a diagnostic laparoscopy with possible removal of an ovarian cyst. Nurse Mae prepares her on the surgical ward of a hospital on the morning of surgery.",
+   "stem": "The surgeon orders hair removal at Ate Joy's operative site. Nurse Mae plans to:",
+   "choices": [
+    "wax the area during her preoperative bath the evening before",
+    "shave the area with a new razor the night before surgery",
+    "shave the area with a razor right after she is admitted",
+    "clip the hair with electric clippers shortly before surgery"
+   ],
+   "correct": "D",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: Razors cause tiny skin nicks that bacteria colonize, increasing surgical site infection. When hair must be removed, electric clippers are used as close to the time of surgery as possible.\nWhy not A: Waxing injures hair follicles and skin, creating entry points for bacteria.\nWhy not B: The problem is the microscopic nicks in the skin, and the longer the gap before incision, the more bacteria grow there. Shaving the night before combines both risks.\nWhy not C: This uses a razor and removes hair even earlier, which raises infection risk further.",
+   "why": [
+    "Waxing injures hair follicles and skin, creating entry points for bacteria.",
+    "The problem is the microscopic nicks in the skin, and the longer the gap before incision, the more bacteria grow there. Shaving the night before combines both risks.",
+    "This uses a razor and removes hair even earlier, which raises infection risk further.",
+    "Razors cause tiny skin nicks that bacteria colonize, increasing surgical site infection. When hair must be removed, electric clippers are used as close to the time of surgery as possible."
+   ]
+  },
+  {
+   "n": 10,
+   "situation_label": "Situation 2",
+   "scenario": "Ate Joy, 29, a call-center agent, is scheduled for a diagnostic laparoscopy with possible removal of an ovarian cyst. Nurse Mae prepares her on the surgical ward of a hospital on the morning of surgery.",
+   "stem": "After giving Ate Joy her preoperative sedative, which action should Nurse Mae take next?",
+   "choices": [
+    "Ask her to walk to the bathroom and void once more",
+    "Raise the side rails and instruct her to stay in bed",
+    "Offer sips of water to relieve the drug's drying effect",
+    "Bring her to the lobby to wait with her family"
+   ],
+   "correct": "B",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: Sedatives cause drowsiness and dizziness, so the client is now a fall risk. Side rails are raised, the bed is lowered, and the call bell is placed within reach.\nWhy not A: Voiding is done before the preoperative medication is given, never after. Walking while sedated invites a fall; if she must void now, she uses a bedpan.\nWhy not C: She is NPO; dry mouth from anticholinergics is relieved with mouth care, not water.\nWhy not D: A sedated client must not be left unsupervised away from her bed.",
+   "why": [
+    "Voiding is done before the preoperative medication is given, never after. Walking while sedated invites a fall; if she must void now, she uses a bedpan.",
+    "Sedatives cause drowsiness and dizziness, so the client is now a fall risk. Side rails are raised, the bed is lowered, and the call bell is placed within reach.",
+    "She is NPO; dry mouth from anticholinergics is relieved with mouth care, not water.",
+    "A sedated client must not be left unsupervised away from her bed."
+   ]
+  },
+  {
+   "n": 11,
+   "situation_label": "Situation 3",
+   "scenario": "Mang Lito, 55, a farmer, undergoes an exploratory laparotomy in the operating room of a hospital. Nurse Kat is the scrub nurse and Nurse Ronnie is the circulating nurse.",
+   "stem": "A maintenance worker wearing a scrub suit and cap, but no mask, walks from the corridor into the room where Mang Lito's instrument sets lie open. His attire violates the requirement of the:",
+   "choices": [
+    "Unrestricted zone",
+    "Semi-restricted zone",
+    "Transitional zone",
+    "Restricted zone"
+   ],
+   "correct": "D",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: The operating room itself, where sterile supplies are open and scrubbed persons work, is the restricted zone: full surgical attire, cap, and mask are required.\nWhy not A: Street clothes are allowed in the unrestricted zone, so it cannot be the zone whose rule he broke.\nWhy not B: A room with open sterile supplies is restricted, and masks are required there. His attire would be correct in the corridor, but not inside the operating room.\nWhy not C: The transitional area (dressing rooms) is where staff change; it is not where open sterile supplies are kept.",
+   "why": [
+    "Street clothes are allowed in the unrestricted zone, so it cannot be the zone whose rule he broke.",
+    "A room with open sterile supplies is restricted, and masks are required there. His attire would be correct in the corridor, but not inside the operating room.",
+    "The transitional area (dressing rooms) is where staff change; it is not where open sterile supplies are kept.",
+    "The operating room itself, where sterile supplies are open and scrubbed persons work, is the restricted zone: full surgical attire, cap, and mask are required."
+   ]
+  },
+  {
+   "n": 12,
+   "situation_label": "Situation 3",
+   "scenario": "Mang Lito, 55, a farmer, undergoes an exploratory laparotomy in the operating room of a hospital. Nurse Kat is the scrub nurse and Nurse Ronnie is the circulating nurse.",
+   "stem": "While waiting for the surgeon, Nurse Kat lets her gloved hands drop below waist level. What should she do?",
+   "choices": [
+    "Consider the gloves contaminated and have them replaced",
+    "Raise her hands to chest level and continue working",
+    "Wipe the gloves with alcohol held out by the circulator",
+    "Rinse the gloves with sterile saline before touching items"
+   ],
+   "correct": "A",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: Anything below the waist is out of view and considered unsterile. Once the gloves have been there, they are contaminated and must be changed.\nWhy not B: Once an item leaves the sterile zone, it stays contaminated even after it returns. Bringing contaminated gloves back to the field spreads the contamination.\nWhy not C: Alcohol does not restore sterility to gloves.\nWhy not D: Saline does not sterilize a contaminated glove.",
+   "why": [
+    "Anything below the waist is out of view and considered unsterile. Once the gloves have been there, they are contaminated and must be changed.",
+    "Once an item leaves the sterile zone, it stays contaminated even after it returns. Bringing contaminated gloves back to the field spreads the contamination.",
+    "Alcohol does not restore sterility to gloves.",
+    "Saline does not sterilize a contaminated glove."
+   ]
+  },
+  {
+   "n": 13,
+   "situation_label": "Situation 3",
+   "scenario": "Mang Lito, 55, a farmer, undergoes an exploratory laparotomy in the operating room of a hospital. Nurse Kat is the scrub nurse and Nurse Ronnie is the circulating nurse.",
+   "stem": "Nurse Kat needs to move past the surgical assistant, who is also scrubbed. Two sterile team members pass each other:",
+   "choices": [
+    "Back to front, with hands clasped at the chest",
+    "Side by side, facing the same direction",
+    "Front to back, keeping one arm's length",
+    "Face to face or back to back"
+   ],
+   "correct": "D",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Remembering",
+   "rationale": "Why it is correct: The front of the gown is sterile; the back is not. Passing face to face keeps sterile against sterile, and back to back keeps unsterile against unsterile.\nWhy not A: Back to front also puts an unsterile back against a sterile front.\nWhy not B: The sides of the gown are not considered sterile, so sterile surfaces may meet only sterile surfaces. Brushing side to side can contaminate the sleeves and front.\nWhy not C: Front to back places a sterile front against an unsterile back.",
+   "why": [
+    "Back to front also puts an unsterile back against a sterile front.",
+    "The sides of the gown are not considered sterile, so sterile surfaces may meet only sterile surfaces. Brushing side to side can contaminate the sleeves and front.",
+    "Front to back places a sterile front against an unsterile back.",
+    "The front of the gown is sterile; the back is not. Passing face to face keeps sterile against sterile, and back to back keeps unsterile against unsterile."
+   ]
+  },
+  {
+   "n": 14,
+   "situation_label": "Situation 3",
+   "scenario": "Mang Lito, 55, a farmer, undergoes an exploratory laparotomy in the operating room of a hospital. Nurse Kat is the scrub nurse and Nurse Ronnie is the circulating nurse.",
+   "stem": "Which task should be carried out by Nurse Ronnie rather than by Nurse Kat?",
+   "choices": [
+    "Passing instruments to the surgeon during the procedure",
+    "Opening sterile packs and adding supplies to the field",
+    "Loading suture needles onto the needle holders",
+    "Arranging the instruments in order on the back table"
+   ],
+   "correct": "B",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Understanding",
+   "rationale": "Why it is correct: The circulating nurse is unsterile and works outside the sterile field: opening packages, delivering supplies, positioning, documenting, and handling specimens.\nWhy not A: Passing instruments is a scrub nurse function.\nWhy not C: Loading needles onto needle holders is done within the sterile field by the scrub nurse.\nWhy not D: Anything that touches the contents of the sterile field is done by a scrubbed person. The circulator may only open packs outward and drop items onto the field.",
+   "why": [
+    "Passing instruments is a scrub nurse function.",
+    "The circulating nurse is unsterile and works outside the sterile field: opening packages, delivering supplies, positioning, documenting, and handling specimens.",
+    "Loading needles onto needle holders is done within the sterile field by the scrub nurse.",
+    "Anything that touches the contents of the sterile field is done by a scrubbed person. The circulator may only open packs outward and drop items onto the field."
+   ]
+  },
+  {
+   "n": 15,
+   "situation_label": "Situation 3",
+   "scenario": "Mang Lito, 55, a farmer, undergoes an exploratory laparotomy in the operating room of a hospital. Nurse Kat is the scrub nurse and Nurse Ronnie is the circulating nurse.",
+   "stem": "As the peritoneum is about to be closed, the sponge count comes up one short. What should Nurse Ronnie do first?",
+   "choices": [
+    "Inform the surgeon at once so closure is held during a search",
+    "Assume it was discarded and complete the count record",
+    "Fill out an incident report before telling the surgical team",
+    "Recount all sponges after the skin is closed to avoid delay"
+   ],
+   "correct": "A",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Analyzing",
+   "rationale": "Why it is correct: A count discrepancy is reported to the surgeon immediately so that closure stops while the field, floor, linens, and wound are searched. An X-ray is taken if the sponge is not found.\nWhy not B: A missing item is never assumed to be discarded.\nWhy not C: Documentation follows, but the client's safety comes first.\nWhy not D: The search must happen before the cavity is closed. Recounting after skin closure is too late; a retained sponge would need another operation.",
+   "why": [
+    "A count discrepancy is reported to the surgeon immediately so that closure stops while the field, floor, linens, and wound are searched. An X-ray is taken if the sponge is not found.",
+    "A missing item is never assumed to be discarded.",
+    "Documentation follows, but the client's safety comes first.",
+    "The search must happen before the cavity is closed. Recounting after skin closure is too late; a retained sponge would need another operation."
+   ]
+  },
+  {
+   "n": 16,
+   "situation_label": "Situation 4",
+   "scenario": "Tita Nora, 50, a public school teacher with a body mass index (BMI) of 35, is having a total abdominal hysterectomy under general anesthesia at a hospital. Nurse Gem is her circulating nurse.",
+   "stem": "Nurse Gem prepares to apply the dispersive (grounding) pad for the electrosurgical unit. The best site is:",
+   "choices": [
+    "the skin directly over the bony ridge of the hip",
+    "the ankle, where the skin has very little hair",
+    "the clean, dry skin over the fleshy part of the thigh",
+    "the healed scar of her previous cesarean incision"
+   ],
+   "correct": "C",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: The pad must lie on clean, dry, hair-free skin over a large, well-perfused muscle mass (thigh, buttock), close to the operative site and away from bone, scars, and metal implants, so that current disperses safely.\nWhy not A: Current disperses safely through well-perfused muscle; bone and thin tissue concentrate heat. Over a bony prominence, current density rises and can burn the skin.\nWhy not B: The ankle has little muscle mass and lies over bone.\nWhy not D: Scar tissue has poor blood supply and disperses current poorly.",
+   "why": [
+    "Current disperses safely through well-perfused muscle; bone and thin tissue concentrate heat. Over a bony prominence, current density rises and can burn the skin.",
+    "The ankle has little muscle mass and lies over bone.",
+    "The pad must lie on clean, dry, hair-free skin over a large, well-perfused muscle mass (thigh, buttock), close to the operative site and away from bone, scars, and metal implants, so that current disperses safely.",
+    "Scar tissue has poor blood supply and disperses current poorly."
+   ]
+  },
+  {
+   "n": 17,
+   "situation_label": "Situation 4",
+   "scenario": "Tita Nora, 50, a public school teacher with a body mass index (BMI) of 35, is having a total abdominal hysterectomy under general anesthesia at a hospital. Nurse Gem is her circulating nurse.",
+   "stem": "Tita Nora's operative site is painted with an alcohol-based antiseptic. To prevent a surgical fire, Nurse Gem ensures that the team:",
+   "choices": [
+    "lets the solution dry completely before applying drapes",
+    "lets excess solution pool under the client's back",
+    "raises oxygen flow under the drapes for breathing",
+    "drapes at once so the antiseptic cannot evaporate"
+   ],
+   "correct": "A",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: Alcohol vapor is fuel. Trapped under drapes, it can be ignited by the electrosurgical unit in an oxygen-rich space. The prep must dry fully, and pooled solution is removed.\nWhy not B: Pooled alcohol is a fuel source and can also cause chemical burns.\nWhy not C: Extra oxygen under drapes feeds a fire.\nWhy not D: Alcohol vapor trapped under drapes is fuel waiting for the electrosurgical spark. Draping a wet prep traps the vapor exactly where the spark occurs.",
+   "why": [
+    "Alcohol vapor is fuel. Trapped under drapes, it can be ignited by the electrosurgical unit in an oxygen-rich space. The prep must dry fully, and pooled solution is removed.",
+    "Pooled alcohol is a fuel source and can also cause chemical burns.",
+    "Extra oxygen under drapes feeds a fire.",
+    "Alcohol vapor trapped under drapes is fuel waiting for the electrosurgical spark. Draping a wet prep traps the vapor exactly where the spark occurs."
+   ]
+  },
+  {
+   "n": 18,
+   "situation_label": "Situation 4",
+   "scenario": "Tita Nora, 50, a public school teacher with a body mass index (BMI) of 35, is having a total abdominal hysterectomy under general anesthesia at a hospital. Nurse Gem is her circulating nurse.",
+   "stem": "Thirty minutes after induction, the monitor shows a rapid, unexplained rise in end-tidal carbon dioxide and a heart rate of 140/min, and Tita Nora's jaw muscles become rigid. Nurse Gem should immediately obtain:",
+   "choices": [
+    "Neostigmine",
+    "Naloxone",
+    "Flumazenil",
+    "Dantrolene"
+   ],
+   "correct": "D",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Analyzing",
+   "rationale": "Why it is correct: Rising end-tidal CO2, tachycardia, and masseter rigidity are early signs of malignant hyperthermia. Dantrolene relaxes skeletal muscle by blocking calcium release inside the muscle cell; triggering agents are stopped and 100% oxygen is given.\nWhy not A: Neostigmine reverses nondepolarizing blockade, but this is a hypermetabolic crisis inside the muscle cell. Only dantrolene stops the calcium release that drives the crisis.\nWhy not B: Naloxone reverses opioids and does not affect muscle hypermetabolism.\nWhy not C: Flumazenil reverses benzodiazepines and has no role here.",
+   "why": [
+    "Neostigmine reverses nondepolarizing blockade, but this is a hypermetabolic crisis inside the muscle cell. Only dantrolene stops the calcium release that drives the crisis.",
+    "Naloxone reverses opioids and does not affect muscle hypermetabolism.",
+    "Flumazenil reverses benzodiazepines and has no role here.",
+    "Rising end-tidal CO2, tachycardia, and masseter rigidity are early signs of malignant hyperthermia. Dantrolene relaxes skeletal muscle by blocking calcium release inside the muscle cell; triggering agents are stopped and 100% oxygen is given."
+   ]
+  },
+  {
+   "n": 19,
+   "situation_label": "Situation 4",
+   "scenario": "Tita Nora, 50, a public school teacher with a body mass index (BMI) of 35, is having a total abdominal hysterectomy under general anesthesia at a hospital. Nurse Gem is her circulating nurse.",
+   "stem": "While positioning Tita Nora supine, Nurse Gem places her arms on padded armboards. The arms should be:",
+   "choices": [
+    "abducted less than 90 degrees, with palms facing up",
+    "raised overhead and secured to the anesthesia screen",
+    "crossed over the chest and held by the safety strap",
+    "abducted beyond 90 degrees to give the team more room"
+   ],
+   "correct": "A",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: Abduction beyond 90 degrees stretches the brachial plexus. Keeping the arms below 90 degrees with palms up also reduces pressure on the ulnar nerve.\nWhy not B: Overhead extension also stretches the brachial plexus.\nWhy not C: Crossed arms restrict chest expansion and press on nerves.\nWhy not D: Abduction beyond 90 degrees stretches the brachial plexus. Stretch injury can cause lasting arm weakness and numbness.",
+   "why": [
+    "Abduction beyond 90 degrees stretches the brachial plexus. Keeping the arms below 90 degrees with palms up also reduces pressure on the ulnar nerve.",
+    "Overhead extension also stretches the brachial plexus.",
+    "Crossed arms restrict chest expansion and press on nerves.",
+    "Abduction beyond 90 degrees stretches the brachial plexus. Stretch injury can cause lasting arm weakness and numbness."
+   ]
+  },
+  {
+   "n": 20,
+   "situation_label": "Situation 4",
+   "scenario": "Tita Nora, 50, a public school teacher with a body mass index (BMI) of 35, is having a total abdominal hysterectomy under general anesthesia at a hospital. Nurse Gem is her circulating nurse.",
+   "stem": "The surgeon asks for a steep head-down tilt of the table to improve exposure of the pelvis. Considering Tita Nora's body build, Nurse Gem monitors closely for:",
+   "choices": [
+    "air entering open neck veins with the head raised",
+    "pooling of blood in the legs with reduced venous return",
+    "reduced lung expansion from abdominal organs pushing on the diaphragm",
+    "pressure on the peroneal nerve from the leg supports"
+   ],
+   "correct": "C",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Analyzing",
+   "rationale": "Why it is correct: In the Trendelenburg position, abdominal organs shift toward the diaphragm and limit lung expansion. Obesity adds weight on the diaphragm and worsens the effect.\nWhy not A: Air embolism is a risk of the sitting position, with the head above the heart.\nWhy not B: Pooling in the legs happens when the head is raised (reverse Trendelenburg); in a head-down tilt, blood and organs move toward the head and chest. The direction of the shift is the opposite.\nWhy not D: Peroneal nerve pressure is a lithotomy position risk.",
+   "why": [
+    "Air embolism is a risk of the sitting position, with the head above the heart.",
+    "Pooling in the legs happens when the head is raised (reverse Trendelenburg); in a head-down tilt, blood and organs move toward the head and chest. The direction of the shift is the opposite.",
+    "In the Trendelenburg position, abdominal organs shift toward the diaphragm and limit lung expansion. Obesity adds weight on the diaphragm and worsens the effect.",
+    "Peroneal nerve pressure is a lithotomy position risk."
+   ]
+  },
+  {
+   "n": 21,
+   "situation_label": "Situation 5",
+   "scenario": "Manong Rudy, 45, a construction worker, undergoes open reduction and internal fixation of a fractured right tibia under spinal anesthesia at a hospital. He also has a small cut on his left index finger. Nurse Ella cares for him in the OR and on the orthopedic ward.",
+   "stem": "Five minutes after the spinal injection, Manong Rudy's blood pressure falls from 130/80 to 86/50 mmHg. Nurse Ella recognizes the most likely cause as:",
+   "choices": [
+    "Allergic reaction to the anesthetic agent",
+    "Hidden blood loss from the fractured tibia",
+    "Vasovagal response from procedure anxiety",
+    "Vasodilation from sympathetic nerve blockade"
+   ],
+   "correct": "D",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Analyzing",
+   "rationale": "Why it is correct: Spinal anesthesia blocks sympathetic fibers, causing vasodilation and hypotension, often within minutes of injection. It is treated with IV fluids, vasopressors as ordered, and oxygen.\nWhy not A: An allergic reaction would usually bring rash, wheezing, or swelling.\nWhy not B: Timing matters: a drop within minutes of the block points to sympathetic blockade. Hemorrhage develops progressively and would not coincide so closely with the injection.\nWhy not C: A vasovagal response causes bradycardia and is usually brief.",
+   "why": [
+    "An allergic reaction would usually bring rash, wheezing, or swelling.",
+    "Timing matters: a drop within minutes of the block points to sympathetic blockade. Hemorrhage develops progressively and would not coincide so closely with the injection.",
+    "A vasovagal response causes bradycardia and is usually brief.",
+    "Spinal anesthesia blocks sympathetic fibers, causing vasodilation and hypotension, often within minutes of injection. It is treated with IV fluids, vasopressors as ordered, and oxygen."
+   ]
+  },
+  {
+   "n": 22,
+   "situation_label": "Situation 5",
+   "scenario": "Manong Rudy, 45, a construction worker, undergoes open reduction and internal fixation of a fractured right tibia under spinal anesthesia at a hospital. He also has a small cut on his left index finger. Nurse Ella cares for him in the OR and on the orthopedic ward.",
+   "stem": "On the first postoperative day, Manong Rudy reports a throbbing headache that becomes much worse whenever he sits up. Which measure should Nurse Ella anticipate?",
+   "choices": [
+    "Restrict fluids to lower the pressure around the brain",
+    "Raise the head of the bed to relieve brain congestion",
+    "Keep him lying flat and encourage fluids as ordered",
+    "Walk him in the hallway to restore normal fluid flow"
+   ],
+   "correct": "C",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: A headache that worsens upright after spinal anesthesia comes from cerebrospinal fluid leaking through the puncture. Lying flat, hydration, caffeine, and analgesics help; an epidural blood patch is used if it persists.\nWhy not A: Fluids are encouraged, not restricted, to help replace spinal fluid.\nWhy not B: This headache comes from leaking spinal fluid and low pressure, so upright positions worsen it. Elevating the head lets more fluid drain downward and intensifies the pain.\nWhy not D: Walking keeps him upright and worsens the headache.",
+   "why": [
+    "Fluids are encouraged, not restricted, to help replace spinal fluid.",
+    "This headache comes from leaking spinal fluid and low pressure, so upright positions worsen it. Elevating the head lets more fluid drain downward and intensifies the pain.",
+    "A headache that worsens upright after spinal anesthesia comes from cerebrospinal fluid leaking through the puncture. Lying flat, hydration, caffeine, and analgesics help; an epidural blood patch is used if it persists.",
+    "Walking keeps him upright and worsens the headache."
+   ]
+  },
+  {
+   "n": 23,
+   "situation_label": "Situation 5",
+   "scenario": "Manong Rudy, 45, a construction worker, undergoes open reduction and internal fixation of a fractured right tibia under spinal anesthesia at a hospital. He also has a small cut on his left index finger. Nurse Ella cares for him in the OR and on the orthopedic ward.",
+   "stem": "Before his finger is sutured, Manong Rudy receives moderate (procedural) sedation. Nurse Ella expects that at this level he:",
+   "choices": [
+    "responds purposefully to voice and keeps his own airway",
+    "needs a jaw thrust to keep his airway open",
+    "can be aroused only by repeated painful stimulation",
+    "is unarousable but breathes without any assistance"
+   ],
+   "correct": "A",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Understanding",
+   "rationale": "Why it is correct: In moderate sedation, the client responds purposefully to verbal or light touch, keeps a patent airway without help, and breathes adequately.\nWhy not B: Needing airway support signals sedation deeper than moderate.\nWhy not C: Needing repeated or painful stimulation defines deep sedation. At moderate sedation, a voice or light touch is enough.\nWhy not D: An unarousable client is under general anesthesia.",
+   "why": [
+    "In moderate sedation, the client responds purposefully to verbal or light touch, keeps a patent airway without help, and breathes adequately.",
+    "Needing airway support signals sedation deeper than moderate.",
+    "Needing repeated or painful stimulation defines deep sedation. At moderate sedation, a voice or light touch is enough.",
+    "An unarousable client is under general anesthesia."
+   ]
+  },
+  {
+   "n": 24,
+   "situation_label": "Situation 5",
+   "scenario": "Manong Rudy, 45, a construction worker, undergoes open reduction and internal fixation of a fractured right tibia under spinal anesthesia at a hospital. He also has a small cut on his left index finger. Nurse Ella cares for him in the OR and on the orthopedic ward.",
+   "stem": "While the physician infiltrates lidocaine around the finger wound, Manong Rudy says, \"Parang may tumutunog sa tainga ko, at namamanhid ang paligid ng bibig ko.\" What should Nurse Ella do first?",
+   "choices": [
+    "Reassure him that numbness is the drug working as intended",
+    "Elevate the hand to slow absorption of the drug",
+    "Ask that the injection be stopped and check his vital signs",
+    "Give the ordered oral analgesic to ease his discomfort"
+   ],
+   "correct": "C",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Analyzing",
+   "rationale": "Why it is correct: Ringing in the ears and numbness around the mouth are early central nervous system signs of local anesthetic toxicity. The drug is stopped, the client is monitored closely, and emergency support is prepared before seizures or dysrhythmias develop.\nWhy not A: Numbness at the wound is expected, but numbness around the mouth with ringing ears means the drug has reached the bloodstream. Reassurance delays action until seizures or dysrhythmias appear.\nWhy not B: Elevating the hand does not reverse drug already absorbed.\nWhy not D: An analgesic does not address a toxic reaction.",
+   "why": [
+    "Numbness at the wound is expected, but numbness around the mouth with ringing ears means the drug has reached the bloodstream. Reassurance delays action until seizures or dysrhythmias appear.",
+    "Elevating the hand does not reverse drug already absorbed.",
+    "Ringing in the ears and numbness around the mouth are early central nervous system signs of local anesthetic toxicity. The drug is stopped, the client is monitored closely, and emergency support is prepared before seizures or dysrhythmias develop.",
+    "An analgesic does not address a toxic reaction."
+   ]
+  },
+  {
+   "n": 25,
+   "situation_label": "Situation 5",
+   "scenario": "Manong Rudy, 45, a construction worker, undergoes open reduction and internal fixation of a fractured right tibia under spinal anesthesia at a hospital. He also has a small cut on his left index finger. Nurse Ella cares for him in the OR and on the orthopedic ward.",
+   "stem": "Eight hours after surgery, Manong Rudy has not voided and complains of lower abdominal fullness. Which action should Nurse Ella take first?",
+   "choices": [
+    "Limit oral fluids until he is able to void",
+    "Insert a straight urinary catheter right away",
+    "Give the ordered analgesic and check again in the morning",
+    "Assess the bladder by palpation or a bladder scan"
+   ],
+   "correct": "D",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: Spinal anesthesia, opioids, and immobility commonly cause retention. The nurse first assesses bladder distension or volume, then tries noninvasive measures before catheterizing per order.\nWhy not A: Limiting fluids does not relieve retention and risks dehydration.\nWhy not B: Assessment comes before an invasive intervention, and noninvasive measures are tried first. Catheterizing without confirming bladder volume adds infection risk.\nWhy not C: Delaying until morning allows bladder overdistension.",
+   "why": [
+    "Limiting fluids does not relieve retention and risks dehydration.",
+    "Assessment comes before an invasive intervention, and noninvasive measures are tried first. Catheterizing without confirming bladder volume adds infection risk.",
+    "Delaying until morning allows bladder overdistension.",
+    "Spinal anesthesia, opioids, and immobility commonly cause retention. The nurse first assesses bladder distension or volume, then tries noninvasive measures before catheterizing per order."
+   ]
+  },
+  {
+   "n": 26,
+   "situation_label": "Situation 6",
+   "scenario": "Nurse Mike works in the post-anesthesia care unit (PACU) of a hospital. He receives several clients in succession after general anesthesia.",
+   "stem": "Kuya Arnel, 40, arrives from the OR after general anesthesia. He makes snoring sounds, and his SpO2 drops to 89%. What should Nurse Mike do first?",
+   "choices": [
+    "Increase the infusion rate of his IV fluids",
+    "Give the ordered opioid for his postoperative pain",
+    "Lift the jaw forward with a jaw-thrust maneuver",
+    "Raise the head of the bed to high-Fowler's position"
+   ],
+   "correct": "C",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Analyzing",
+   "rationale": "Why it is correct: Snoring respirations in a client emerging from anesthesia indicate partial airway obstruction from the relaxed tongue. Opening the airway with a jaw thrust or head-tilt–chin-lift comes first, followed by oxygen and an oral airway if needed.\nWhy not A: IV fluids do not relieve an airway obstruction.\nWhy not B: An opioid would worsen respiratory depression.\nWhy not D: Snoring means the tongue is blocking the upper airway, which raising the bed does not correct. The obstruction must be opened manually first; an unconscious head can even fall forward in high-Fowler's.",
+   "why": [
+    "IV fluids do not relieve an airway obstruction.",
+    "An opioid would worsen respiratory depression.",
+    "Snoring respirations in a client emerging from anesthesia indicate partial airway obstruction from the relaxed tongue. Opening the airway with a jaw thrust or head-tilt–chin-lift comes first, followed by oxygen and an oral airway if needed.",
+    "Snoring means the tongue is blocking the upper airway, which raising the bed does not correct. The obstruction must be opened manually first; an unconscious head can even fall forward in high-Fowler's."
+   ]
+  },
+  {
+   "n": 27,
+   "situation_label": "Situation 6",
+   "scenario": "Nurse Mike works in the post-anesthesia care unit (PACU) of a hospital. He receives several clients in succession after general anesthesia.",
+   "stem": "Lola Siony, 76, arrives after a long abdominal procedure, shivering, with a temperature of 35.3°C. Which intervention should Nurse Mike carry out?",
+   "choices": [
+    "Give the ordered antipyretic to control the chills",
+    "Apply warmed blankets and a forced-warm-air cover",
+    "Encourage sips of cold water to stop the shivering",
+    "Remove the blankets so he can assess her skin"
+   ],
+   "correct": "B",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: A temperature below 36°C after surgery is hypothermia, common in older adults after long procedures. Gradual active rewarming reduces shivering, which otherwise raises oxygen demand and cardiac workload.\nWhy not A: These chills come from heat loss; her temperature is low, not high. An antipyretic would lower her temperature further.\nWhy not C: Cold fluids cool her further, and she may still be NPO.\nWhy not D: Removing blankets increases heat loss.",
+   "why": [
+    "These chills come from heat loss; her temperature is low, not high. An antipyretic would lower her temperature further.",
+    "A temperature below 36°C after surgery is hypothermia, common in older adults after long procedures. Gradual active rewarming reduces shivering, which otherwise raises oxygen demand and cardiac workload.",
+    "Cold fluids cool her further, and she may still be NPO.",
+    "Removing blankets increases heat loss."
+   ]
+  },
+  {
+   "n": 28,
+   "situation_label": "Situation 6",
+   "scenario": "Nurse Mike works in the post-anesthesia care unit (PACU) of a hospital. He receives several clients in succession after general anesthesia.",
+   "stem": "Nurse Mike uses the modified Aldrete scoring system before transferring clients to the ward. Transfer is generally allowed at a total score of:",
+   "choices": [
+    "3 to 4",
+    "7 to 8",
+    "9 to 10",
+    "5 to 6"
+   ],
+   "correct": "C",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Remembering",
+   "rationale": "Why it is correct: The modified Aldrete score rates activity, respiration, circulation, consciousness, and oxygen saturation from 0 to 2 each (maximum 10). A score of 9 or more generally indicates readiness for transfer.\nWhy not A: A score of 3–4 indicates a client who still needs close PACU care.\nWhy not B: The usual threshold is 9 or more out of 10. A score of 7–8 means at least one parameter is not yet stable. (Some facilities set 8 as the minimum; follow facility policy.)\nWhy not D: A score of 5–6 shows several unstable parameters.",
+   "why": [
+    "A score of 3–4 indicates a client who still needs close PACU care.",
+    "The usual threshold is 9 or more out of 10. A score of 7–8 means at least one parameter is not yet stable. (Some facilities set 8 as the minimum; follow facility policy.)",
+    "The modified Aldrete score rates activity, respiration, circulation, consciousness, and oxygen saturation from 0 to 2 each (maximum 10). A score of 9 or more generally indicates readiness for transfer.",
+    "A score of 5–6 shows several unstable parameters."
+   ]
+  },
+  {
+   "n": 29,
+   "situation_label": "Situation 6",
+   "scenario": "Nurse Mike works in the post-anesthesia care unit (PACU) of a hospital. He receives several clients in succession after general anesthesia.",
+   "stem": "Mang Celso, 60, is 1 hour post-surgery. Over 30 minutes, his pulse rises from 84 to 112/min, his blood pressure goes from 122/78 to 116/74 mmHg, and he becomes restless with cool, moist skin. Nurse Mike interprets these findings as:",
+   "choices": [
+    "a reaction to pain while awaiting his analgesic",
+    "early compensation for a loss of circulating volume",
+    "a sign of fluid overload from IV therapy",
+    "an expected response while emerging from anesthesia"
+   ],
+   "correct": "B",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Analyzing",
+   "rationale": "Why it is correct: Rising pulse, restlessness, and cool, moist skin are early signs of hypovolemia. Blood pressure is maintained by compensation and falls only later, so the nurse checks the dressing and drains and notifies the surgeon.\nWhy not A: Pain usually raises blood pressure and does not explain the progressive pattern.\nWhy not C: Fluid overload brings a bounding pulse, crackles, and rising blood pressure.\nWhy not D: A rising pulse with cool, moist skin is compensation; blood pressure falls late. Emergence restlessness does not cause progressive tachycardia with cool, clammy skin.",
+   "why": [
+    "Pain usually raises blood pressure and does not explain the progressive pattern.",
+    "Rising pulse, restlessness, and cool, moist skin are early signs of hypovolemia. Blood pressure is maintained by compensation and falls only later, so the nurse checks the dressing and drains and notifies the surgeon.",
+    "Fluid overload brings a bounding pulse, crackles, and rising blood pressure.",
+    "A rising pulse with cool, moist skin is compensation; blood pressure falls late. Emergence restlessness does not cause progressive tachycardia with cool, clammy skin."
+   ]
+  },
+  {
+   "n": 30,
+   "situation_label": "Situation 6",
+   "scenario": "Nurse Mike works in the post-anesthesia care unit (PACU) of a hospital. He receives several clients in succession after general anesthesia.",
+   "stem": "Tatay Nestor, 66, has patient-controlled analgesia (PCA) with morphine. His daughter presses the button while he sleeps \"para hindi na siya magising sa sakit.\" Nurse Mike should:",
+   "choices": [
+    "explain that only her father should press the button",
+    "stop the pump until her father is fully awake",
+    "allow it since the pump limits how often the button works",
+    "teach her to press it every 10 minutes while he sleeps"
+   ],
+   "correct": "A",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Analyzing",
+   "rationale": "Why it is correct: PCA is safe because a sedated client stops pressing the button. When a relative presses it, that safeguard is bypassed and the client may develop oversedation and respiratory depression.\nWhy not B: Stopping the pump without an order leaves his pain uncontrolled.\nWhy not C: PCA's main safeguard is that a drowsy client stops pressing; a relative removes that protection. The lockout limits frequency but cannot detect that the client is already oversedated.\nWhy not D: This encourages dosing by proxy and invites respiratory depression.",
+   "why": [
+    "PCA is safe because a sedated client stops pressing the button. When a relative presses it, that safeguard is bypassed and the client may develop oversedation and respiratory depression.",
+    "Stopping the pump without an order leaves his pain uncontrolled.",
+    "PCA's main safeguard is that a drowsy client stops pressing; a relative removes that protection. The lockout limits frequency but cannot detect that the client is already oversedated.",
+    "This encourages dosing by proxy and invites respiratory depression."
+   ]
+  },
+  {
+   "n": 31,
+   "situation_label": "Situation 7",
+   "scenario": "Lola Cora, 74, a retired seamstress, undergoes wide excision of a breast lump at a hospital. The surgeon requests a frozen section of the tissue. Nurse Pia is the circulating nurse.",
+   "stem": "The surgeon hands off the excised tissue for a frozen section. Nurse Pia should:",
+   "choices": [
+    "soak it in saline overnight and send it the next morning",
+    "place it in 10% formalin before sending it to the laboratory",
+    "keep it in dry gauze and send it at the end of the case",
+    "send it fresh and without preservative to the laboratory at once"
+   ],
+   "correct": "D",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: A frozen section is a rapid examination done while the client is still on the table. The tissue must be sent fresh, without fixative, immediately and properly labeled.\nWhy not A: An overnight delay makes an intraoperative result impossible.\nWhy not B: Frozen section needs fresh, unfixed tissue so it can be frozen and cut quickly. Formalin fixes the tissue and defeats the rapid examination.\nWhy not C: Delay and drying damage the tissue and defeat the purpose of a rapid result.",
+   "why": [
+    "An overnight delay makes an intraoperative result impossible.",
+    "Frozen section needs fresh, unfixed tissue so it can be frozen and cut quickly. Formalin fixes the tissue and defeats the rapid examination.",
+    "Delay and drying damage the tissue and defeat the purpose of a rapid result.",
+    "A frozen section is a rapid examination done while the client is still on the table. The tissue must be sent fresh, without fixative, immediately and properly labeled."
+   ]
+  },
+  {
+   "n": 32,
+   "situation_label": "Situation 7",
+   "scenario": "Lola Cora, 74, a retired seamstress, undergoes wide excision of a breast lump at a hospital. The surgeon requests a frozen section of the tissue. Nurse Pia is the circulating nurse.",
+   "stem": "Nurse Pia records the wound classification. An uninfected breast incision that does not enter the respiratory, digestive, or genitourinary tract is classified as:",
+   "choices": [
+    "Clean",
+    "Contaminated",
+    "Clean-contaminated",
+    "Dirty"
+   ],
+   "correct": "A",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Understanding",
+   "rationale": "Why it is correct: A clean (Class I) wound shows no inflammation and does not enter the respiratory, digestive, or genitourinary tracts.\nWhy not B: Contaminated wounds involve open accidental wounds or a major break in sterile technique.\nWhy not C: Classification depends on whether a colonized tract is entered under controlled conditions. Breast surgery enters no such tract.\nWhy not D: Dirty wounds involve existing infection or perforated organs.",
+   "why": [
+    "A clean (Class I) wound shows no inflammation and does not enter the respiratory, digestive, or genitourinary tracts.",
+    "Contaminated wounds involve open accidental wounds or a major break in sterile technique.",
+    "Classification depends on whether a colonized tract is entered under controlled conditions. Breast surgery enters no such tract.",
+    "Dirty wounds involve existing infection or perforated organs."
+   ]
+  },
+  {
+   "n": 33,
+   "situation_label": "Situation 7",
+   "scenario": "Lola Cora, 74, a retired seamstress, undergoes wide excision of a breast lump at a hospital. The surgeon requests a frozen section of the tissue. Nurse Pia is the circulating nurse.",
+   "stem": "After the case, the empty paper wrappers and plastic packaging of the sterile supplies, which had no contact with blood or body fluids, go into the bin colored:",
+   "choices": [
+    "Yellow",
+    "Black",
+    "Green",
+    "Red"
+   ],
+   "correct": "B",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Remembering",
+   "rationale": "Why it is correct: Under the DOH health care waste color-coding scheme, black bins are for non-infectious dry waste such as paper and packaging.\nWhy not A: Segregation depends on contact with blood or body fluids, not on the room where the waste came from. Yellow bins are for infectious and pathological waste; placing clean waste there wastes costly treatment.\nWhy not C: Green bins are for non-infectious wet (biodegradable) waste, such as food scraps.\nWhy not D: Red, puncture-proof containers are for sharps.",
+   "why": [
+    "Segregation depends on contact with blood or body fluids, not on the room where the waste came from. Yellow bins are for infectious and pathological waste; placing clean waste there wastes costly treatment.",
+    "Under the DOH health care waste color-coding scheme, black bins are for non-infectious dry waste such as paper and packaging.",
+    "Green bins are for non-infectious wet (biodegradable) waste, such as food scraps.",
+    "Red, puncture-proof containers are for sharps."
+   ]
+  },
+  {
+   "n": 34,
+   "situation_label": "Situation 7",
+   "scenario": "Lola Cora, 74, a retired seamstress, undergoes wide excision of a breast lump at a hospital. The surgeon requests a frozen section of the tissue. Nurse Pia is the circulating nurse.",
+   "stem": "Nurse Pia opens a wrapped sterile pack on a table. She correctly opens the first flap:",
+   "choices": [
+    "Toward her body",
+    "To her dominant side",
+    "Away from her body",
+    "Toward the surgeon's side"
+   ],
+   "correct": "C",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Understanding",
+   "rationale": "Why it is correct: Opening the far flap first means the remaining flaps can be opened without reaching across the exposed sterile contents; the last flap is pulled toward the nurse.\nWhy not A: The first flap goes away so the nurse never reaches over the exposed sterile area. Opening the near flap first leaves the far flap to be opened by reaching across the sterile inside.\nWhy not B: Side flaps are opened second, after the far flap.\nWhy not D: The direction depends on the nurse's position, not on where the surgeon stands.",
+   "why": [
+    "The first flap goes away so the nurse never reaches over the exposed sterile area. Opening the near flap first leaves the far flap to be opened by reaching across the sterile inside.",
+    "Side flaps are opened second, after the far flap.",
+    "Opening the far flap first means the remaining flaps can be opened without reaching across the exposed sterile contents; the last flap is pulled toward the nurse.",
+    "The direction depends on the nurse's position, not on where the surgeon stands."
+   ]
+  },
+  {
+   "n": 35,
+   "situation_label": "Situation 7",
+   "scenario": "Lola Cora, 74, a retired seamstress, undergoes wide excision of a breast lump at a hospital. The surgeon requests a frozen section of the tissue. Nurse Pia is the circulating nurse.",
+   "stem": "At the end of the procedure, Lola Cora, still drowsy, is moved from the OR table to the stretcher. Nurse Pia ensures that the team:",
+   "choices": [
+    "slides her across quickly before she becomes fully awake",
+    "lifts her on a draw sheet with enough staff",
+    "asks her to shift herself over to the stretcher",
+    "pulls her by the arms while another holds the stretcher"
+   ],
+   "correct": "B",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: Older adults have thin, fragile skin that tears with friction and shear. Lifting with a draw sheet and enough staff, slowly, also prevents sudden hypotension after anesthesia.\nWhy not A: Sliding causes friction and shear on fragile skin, and rapid moves can drop blood pressure. Skin injury happens whether or not she feels it.\nWhy not C: A drowsy client cannot safely move herself.\nWhy not D: Pulling by the arms risks shoulder injury and skin tears.",
+   "why": [
+    "Sliding causes friction and shear on fragile skin, and rapid moves can drop blood pressure. Skin injury happens whether or not she feels it.",
+    "Older adults have thin, fragile skin that tears with friction and shear. Lifting with a draw sheet and enough staff, slowly, also prevents sudden hypotension after anesthesia.",
+    "A drowsy client cannot safely move herself.",
+    "Pulling by the arms risks shoulder injury and skin tears."
+   ]
+  },
+  {
+   "n": 36,
+   "situation_label": "Situation 8",
+   "scenario": "Mang Ernie, 58, a fisherman, is on the surgical ward of a hospital after an exploratory laparotomy with bowel resection. He has a nasogastric tube to low continuous suction and a closed-bulb wound drain. Nurse Leah is assigned to him.",
+   "stem": "After four days of nasogastric suction, Nurse Leah reviews Mang Ernie's laboratory results. She anticipates finding:",
+   "choices": [
+    "respiratory alkalosis with hyperkalemia",
+    "metabolic acidosis with hypokalemia",
+    "metabolic acidosis with hyperkalemia",
+    "metabolic alkalosis with hypokalemia"
+   ],
+   "correct": "D",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Analyzing",
+   "rationale": "Why it is correct: Gastric fluid is rich in hydrochloric acid, potassium, and chloride. Prolonged suction removes acid and potassium, causing metabolic alkalosis and hypokalemia.\nWhy not A: The cause is metabolic (loss of acid), not respiratory, and potassium falls.\nWhy not B: Acidosis follows loss of lower GI fluids (diarrhea), which are rich in bicarbonate. Suction removes acid from the stomach, leaving the body alkalotic.\nWhy not C: Neither the acid-base change nor the potassium change matches gastric fluid loss.",
+   "why": [
+    "The cause is metabolic (loss of acid), not respiratory, and potassium falls.",
+    "Acidosis follows loss of lower GI fluids (diarrhea), which are rich in bicarbonate. Suction removes acid from the stomach, leaving the body alkalotic.",
+    "Neither the acid-base change nor the potassium change matches gastric fluid loss.",
+    "Gastric fluid is rich in hydrochloric acid, potassium, and chloride. Prolonged suction removes acid and potassium, causing metabolic alkalosis and hypokalemia."
+   ]
+  },
+  {
+   "n": 37,
+   "situation_label": "Situation 8",
+   "scenario": "Mang Ernie, 58, a fisherman, is on the surgical ward of a hospital after an exploratory laparotomy with bowel resection. He has a nasogastric tube to low continuous suction and a closed-bulb wound drain. Nurse Leah is assigned to him.",
+   "stem": "Which finding tells Nurse Leah that Mang Ernie's peristalsis is returning?",
+   "choices": [
+    "Frequent episodes of hiccups",
+    "A firm, distended abdomen",
+    "Passage of flatus per rectum",
+    "Yellow-green nasogastric drainage"
+   ],
+   "correct": "C",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Understanding",
+   "rationale": "Why it is correct: Passing flatus (along with returning bowel sounds and stool) shows that the intestines are propelling contents again, which guides NG tube removal and diet progression.\nWhy not A: Hiccups come from diaphragm irritation or gastric distension, not from returning peristalsis.\nWhy not B: A firm, distended abdomen suggests ileus or obstruction.\nWhy not D: Bile-stained gastric drainage is common with an NG tube and does not show intestinal movement. Only passing gas or stool shows the intestines are moving contents forward.",
+   "why": [
+    "Hiccups come from diaphragm irritation or gastric distension, not from returning peristalsis.",
+    "A firm, distended abdomen suggests ileus or obstruction.",
+    "Passing flatus (along with returning bowel sounds and stool) shows that the intestines are propelling contents again, which guides NG tube removal and diet progression.",
+    "Bile-stained gastric drainage is common with an NG tube and does not show intestinal movement. Only passing gas or stool shows the intestines are moving contents forward."
+   ]
+  },
+  {
+   "n": 38,
+   "situation_label": "Situation 8",
+   "scenario": "Mang Ernie, 58, a fisherman, is on the surgical ward of a hospital after an exploratory laparotomy with bowel resection. He has a nasogastric tube to low continuous suction and a closed-bulb wound drain. Nurse Leah is assigned to him.",
+   "stem": "On the sixth postoperative day, Mang Ernie coughs hard and says, \"Parang may bumigay sa tahi ko.\" Nurse Leah sees loops of bowel protruding through the incision. What should she do first?",
+   "choices": [
+    "Gently push the loops back into the abdominal cavity",
+    "Cover the wound with sterile, saline-moistened dressings",
+    "Have him sit upright and cough to check the opening",
+    "Apply dry gauze and fasten an abdominal binder snugly"
+   ],
+   "correct": "B",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Analyzing",
+   "rationale": "Why it is correct: When organs protrude through a separated wound, they are covered at once with sterile, saline-moistened dressings to keep them moist and protected. The client is placed in low Fowler's with knees flexed while the surgeon is notified.\nWhy not A: Only the surgeon replaces the organs; pushing them back risks injury and infection.\nWhy not C: Sitting upright and coughing increase abdominal pressure and push out more bowel.\nWhy not D: Once organs are exposed, keeping them moist and protected comes first. Dry gauze sticks to and dries the bowel, and a tight binder presses on exposed organs.",
+   "why": [
+    "Only the surgeon replaces the organs; pushing them back risks injury and infection.",
+    "When organs protrude through a separated wound, they are covered at once with sterile, saline-moistened dressings to keep them moist and protected. The client is placed in low Fowler's with knees flexed while the surgeon is notified.",
+    "Sitting upright and coughing increase abdominal pressure and push out more bowel.",
+    "Once organs are exposed, keeping them moist and protected comes first. Dry gauze sticks to and dries the bowel, and a tight binder presses on exposed organs."
+   ]
+  },
+  {
+   "n": 39,
+   "situation_label": "Situation 8",
+   "scenario": "Mang Ernie, 58, a fisherman, is on the surgical ward of a hospital after an exploratory laparotomy with bowel resection. He has a nasogastric tube to low continuous suction and a closed-bulb wound drain. Nurse Leah is assigned to him.",
+   "stem": "On day 4, Mang Ernie reports pain in his left calf. Nurse Leah notes that the calf is warm, reddened, and larger than the right. Which action is appropriate?",
+   "choices": [
+    "Keep the leg at rest and report the findings promptly",
+    "Apply the compression device to the painful leg",
+    "Walk him in the hallway to improve blood flow",
+    "Massage the calf gently to relieve the muscle cramp"
+   ],
+   "correct": "A",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Analyzing",
+   "rationale": "Why it is correct: One-sided calf pain, warmth, redness, and swelling suggest deep vein thrombosis. The limb is rested, nothing is done that could dislodge the clot, and the findings are reported for diagnostic testing and anticoagulation.\nWhy not B: Compression is for prevention; once a clot is suspected, squeezing the leg may dislodge it. A dislodged clot can travel to the lungs.\nWhy not C: Ambulation is withheld until the provider evaluates the leg.\nWhy not D: Massage may dislodge the clot.",
+   "why": [
+    "One-sided calf pain, warmth, redness, and swelling suggest deep vein thrombosis. The limb is rested, nothing is done that could dislodge the clot, and the findings are reported for diagnostic testing and anticoagulation.",
+    "Compression is for prevention; once a clot is suspected, squeezing the leg may dislodge it. A dislodged clot can travel to the lungs.",
+    "Ambulation is withheld until the provider evaluates the leg.",
+    "Massage may dislodge the clot."
+   ]
+  },
+  {
+   "n": 40,
+   "situation_label": "Situation 8",
+   "scenario": "Mang Ernie, 58, a fisherman, is on the surgical ward of a hospital after an exploratory laparotomy with bowel resection. He has a nasogastric tube to low continuous suction and a closed-bulb wound drain. Nurse Leah is assigned to him.",
+   "stem": "Nurse Leah empties Mang Ernie's closed-bulb wound drain. To keep it working properly, she should:",
+   "choices": [
+    "empty it only when it becomes completely full",
+    "compress the bulb before closing the port again",
+    "irrigate the tubing with saline every shift",
+    "leave the bulb fully expanded so fluid flows in freely"
+   ],
+   "correct": "B",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: A closed-bulb drain works by negative pressure. Squeezing the bulb flat before capping it re-creates the suction that pulls fluid from the wound.\nWhy not A: A full bulb loses suction; it is emptied when about half full or as ordered.\nWhy not C: Routine irrigation is not done without a specific order.\nWhy not D: The bulb works by suction, which exists only while it is compressed. An expanded bulb has no negative pressure, so fluid collects in the wound.",
+   "why": [
+    "A full bulb loses suction; it is emptied when about half full or as ordered.",
+    "A closed-bulb drain works by negative pressure. Squeezing the bulb flat before capping it re-creates the suction that pulls fluid from the wound.",
+    "Routine irrigation is not done without a specific order.",
+    "The bulb works by suction, which exists only while it is compressed. An expanded bulb has no negative pressure, so fluid collects in the wound."
+   ]
+  },
+  {
+   "n": 41,
+   "situation_label": "Situation 9",
+   "scenario": "Nurse Abby works in the day surgery unit of a hospital, where she prepares and discharges clients of different ages.",
+   "stem": "Kiko, 4, is scheduled for repair of an umbilical hernia. The best way for Nurse Abby to prepare him is to:",
+   "choices": [
+    "show him labeled diagrams of the abdominal organs involved",
+    "say nothing about it so he will not become frightened",
+    "start detailed teaching about a week before the operation",
+    "give simple explanations shortly before, using dolls and play"
+   ],
+   "correct": "D",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: Preschoolers have a limited sense of time and use magical thinking. Simple, concrete explanations given close to the event, with play and dolls, prepare them without building prolonged anxiety.\nWhy not A: Diagrams of internal organs suit older school-age children and adolescents.\nWhy not B: Silence lets him imagine something worse.\nWhy not C: A 4-year-old has a limited sense of time, so teaching days ahead only builds anxiety. By surgery day, he may have forgotten or filled the gaps with fantasy.",
+   "why": [
+    "Diagrams of internal organs suit older school-age children and adolescents.",
+    "Silence lets him imagine something worse.",
+    "A 4-year-old has a limited sense of time, so teaching days ahead only builds anxiety. By surgery day, he may have forgotten or filled the gaps with fantasy.",
+    "Preschoolers have a limited sense of time and use magical thinking. Simple, concrete explanations given close to the event, with play and dolls, prepare them without building prolonged anxiety."
+   ]
+  },
+  {
+   "n": 42,
+   "situation_label": "Situation 9",
+   "scenario": "Nurse Abby works in the day surgery unit of a hospital, where she prepares and discharges clients of different ages.",
+   "stem": "Bea, 15, is scheduled for removal of a cyst on her wrist. Nurse Abby anticipates that Bea's greatest concern will most likely be:",
+   "choices": [
+    "loss of trust in her primary caregiver",
+    "changes in her appearance and her privacy",
+    "fear that her body parts will be mutilated",
+    "fear of being separated from her parents"
+   ],
+   "correct": "B",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Understanding",
+   "rationale": "Why it is correct: Adolescents are forming their identity, so body image, privacy, and peer acceptance are their main concerns during hospitalization and surgery.\nWhy not A: Trust issues relate to infancy (trust vs mistrust).\nWhy not C: Fear of mutilation is typical of preschoolers.\nWhy not D: Separation anxiety peaks in toddlers and preschoolers; adolescents focus on appearance, privacy, and peers. Bea's developmental stage centers on identity and body image.",
+   "why": [
+    "Trust issues relate to infancy (trust vs mistrust).",
+    "Adolescents are forming their identity, so body image, privacy, and peer acceptance are their main concerns during hospitalization and surgery.",
+    "Fear of mutilation is typical of preschoolers.",
+    "Separation anxiety peaks in toddlers and preschoolers; adolescents focus on appearance, privacy, and peers. Bea's developmental stage centers on identity and body image."
+   ]
+  },
+  {
+   "n": 43,
+   "situation_label": "Situation 9",
+   "scenario": "Nurse Abby works in the day surgery unit of a hospital, where she prepares and discharges clients of different ages.",
+   "stem": "Ate Rosa, 40, a canteen cook, says her lips itch and swell whenever she eats banana, avocado, or kiwi. Before her surgery, Nurse Abby should:",
+   "choices": [
+    "alert the team to prepare a latex-free environment",
+    "avoid iodine-based skin antiseptic during the skin prep",
+    "ask that dantrolene be kept ready in the room",
+    "plan to avoid opioids for her postoperative pain"
+   ],
+   "correct": "A",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Analyzing",
+   "rationale": "Why it is correct: Banana, avocado, kiwi, and chestnut share proteins with natural rubber latex (latex-fruit syndrome). This client is at risk for a latex reaction, which can range from dermatitis to anaphylaxis.\nWhy not B: These specific fruits cross-react with latex proteins; the old iodine concern was tied to seafood, not fruit. Avoiding iodine does not protect her from the cross-reaction that matters.\nWhy not C: Dantrolene is for malignant hyperthermia, which is unrelated to food allergy.\nWhy not D: Fruit allergy is not a reason to withhold opioids.",
+   "why": [
+    "Banana, avocado, kiwi, and chestnut share proteins with natural rubber latex (latex-fruit syndrome). This client is at risk for a latex reaction, which can range from dermatitis to anaphylaxis.",
+    "These specific fruits cross-react with latex proteins; the old iodine concern was tied to seafood, not fruit. Avoiding iodine does not protect her from the cross-reaction that matters.",
+    "Dantrolene is for malignant hyperthermia, which is unrelated to food allergy.",
+    "Fruit allergy is not a reason to withhold opioids."
+   ]
+  },
+  {
+   "n": 44,
+   "situation_label": "Situation 9",
+   "scenario": "Nurse Abby works in the day surgery unit of a hospital, where she prepares and discharges clients of different ages.",
+   "stem": "Kuya Jun, 38, had a procedure under general anesthesia in the day surgery unit. He is alert and says he will ride a jeepney home alone. Nurse Abby should:",
+   "choices": [
+    "permit him to drive himself if the trip is short",
+    "arrange for a responsible adult to take him home",
+    "allow him to leave alone once he can walk steadily",
+    "let him go by taxi once his pain is under control"
+   ],
+   "correct": "B",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: Anesthetic effects on judgment, balance, and reaction time can last up to 24 hours. A responsible adult must accompany the client home and ideally stay with him.\nWhy not A: Driving within 24 hours of general anesthesia is unsafe at any distance.\nWhy not C: Anesthetic effects on judgment and reaction time persist for up to 24 hours even when the client seems alert. He could fall, get lost, or be unable to respond to a complication on the way home.\nWhy not D: Traveling alone is still unsafe, even with pain controlled.",
+   "why": [
+    "Driving within 24 hours of general anesthesia is unsafe at any distance.",
+    "Anesthetic effects on judgment, balance, and reaction time can last up to 24 hours. A responsible adult must accompany the client home and ideally stay with him.",
+    "Anesthetic effects on judgment and reaction time persist for up to 24 hours even when the client seems alert. He could fall, get lost, or be unable to respond to a complication on the way home.",
+    "Traveling alone is still unsafe, even with pain controlled."
+   ]
+  },
+  {
+   "n": 45,
+   "situation_label": "Situation 9",
+   "scenario": "Nurse Abby works in the day surgery unit of a hospital, where she prepares and discharges clients of different ages.",
+   "stem": "Tatay Romy, 60, who uses insulin for type 2 diabetes, is NPO for surgery scheduled late this morning. His usual morning insulin dose is due. Nurse Abby should:",
+   "choices": [
+    "check his glucose and clarify the insulin dose with the provider",
+    "give his usual full insulin dose to prevent hyperglycemia",
+    "omit glucose monitoring since he is not eating",
+    "give glucose tablets with water to prevent hypoglycemia"
+   ],
+   "correct": "A",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Analyzing",
+   "rationale": "Why it is correct: A full insulin dose without food can cause hypoglycemia, whose signs are masked under anesthesia. The dose is usually reduced or adjusted by order, and glucose is monitored closely.\nWhy not B: Without food, a full dose can cause hypoglycemia that anesthesia masks. The dose must be adjusted by the provider, not given automatically.\nWhy not C: Fasting increases the need for glucose monitoring.\nWhy not D: Oral intake breaks NPO; IV dextrose is used if ordered.",
+   "why": [
+    "A full insulin dose without food can cause hypoglycemia, whose signs are masked under anesthesia. The dose is usually reduced or adjusted by order, and glucose is monitored closely.",
+    "Without food, a full dose can cause hypoglycemia that anesthesia masks. The dose must be adjusted by the provider, not given automatically.",
+    "Fasting increases the need for glucose monitoring.",
+    "Oral intake breaks NPO; IV dextrose is used if ordered."
+   ]
+  },
+  {
+   "n": 46,
+   "situation_label": "Situation 10",
+   "scenario": "Nurse Grace supervises a senior nursing student, Student Nurse Ivy, in the OR and on the surgical ward of a hospital.",
+   "stem": "The student observes the team confirm the client's identity, the site marking, the anesthesia machine and medication check, a working pulse oximeter, known allergies, and airway risk, all before induction of anesthesia. This phase of the WHO Surgical Safety Checklist is the:",
+   "choices": [
+    "Sign Out",
+    "Sign In",
+    "Handover",
+    "Time Out"
+   ],
+   "correct": "B",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Remembering",
+   "rationale": "Why it is correct: Sign In is completed before induction of anesthesia. Time Out happens before skin incision, and Sign Out before the client leaves the operating room.\nWhy not A: Sign Out happens before the client leaves the OR and covers counts and specimen labeling.\nWhy not C: Handover is the transfer of care, for example to the PACU nurse; it is not a checklist phase.\nWhy not D: The phases are defined by timing: Sign In before induction, Time Out before incision. These checks occurred before induction, which places them in Sign In.",
+   "why": [
+    "Sign Out happens before the client leaves the OR and covers counts and specimen labeling.",
+    "Sign In is completed before induction of anesthesia. Time Out happens before skin incision, and Sign Out before the client leaves the operating room.",
+    "Handover is the transfer of care, for example to the PACU nurse; it is not a checklist phase.",
+    "The phases are defined by timing: Sign In before induction, Time Out before incision. These checks occurred before induction, which places them in Sign In."
+   ]
+  },
+  {
+   "n": 47,
+   "situation_label": "Situation 10",
+   "scenario": "Nurse Grace supervises a senior nursing student, Student Nurse Ivy, in the OR and on the surgical ward of a hospital.",
+   "stem": "Student Nurse Ivy asks when to put antiembolism stockings on her postoperative client. Nurse Grace instructs her to apply them:",
+   "choices": [
+    "in the morning before the client gets out of bed",
+    "after the client has walked for a few minutes",
+    "at bedtime, when the legs are most swollen",
+    "right after a warm shower while the skin is damp"
+   ],
+   "correct": "A",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: Stockings are applied before the legs become dependent, while veins are not yet distended and edema has not developed.\nWhy not B: Stockings go on before the legs hang down, before veins fill and swelling begins. After walking, blood has already pooled and edema has started.\nWhy not C: Applying them over swollen legs traps edema and is uncomfortable.\nWhy not D: Damp skin makes application difficult and causes wrinkling and skin irritation.",
+   "why": [
+    "Stockings are applied before the legs become dependent, while veins are not yet distended and edema has not developed.",
+    "Stockings go on before the legs hang down, before veins fill and swelling begins. After walking, blood has already pooled and edema has started.",
+    "Applying them over swollen legs traps edema and is uncomfortable.",
+    "Damp skin makes application difficult and causes wrinkling and skin irritation."
+   ]
+  },
+  {
+   "n": 48,
+   "situation_label": "Situation 10",
+   "scenario": "Nurse Grace supervises a senior nursing student, Student Nurse Ivy, in the OR and on the surgical ward of a hospital.",
+   "stem": "Which task may Nurse Grace delegate to the unlicensed assistive personnel (UAP) on the surgical ward?",
+   "choices": [
+    "checking the incision for redness and drainage",
+    "evaluating pain relief after an IV analgesic dose",
+    "assisting a stable client to walk in the hallway",
+    "teaching a client to splint the incision when coughing"
+   ],
+   "correct": "C",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: Assisting a stable client with ambulation is a routine, predictable task within UAP scope. Assessment, teaching, and evaluation remain with the registered nurse.\nWhy not A: Inspecting a wound to judge its condition is assessment, which stays with the RN. UAP may report what they notice but cannot perform the assessment.\nWhy not B: Evaluation of a drug's effect is a registered nurse responsibility.\nWhy not D: Teaching is a registered nurse responsibility.",
+   "why": [
+    "Inspecting a wound to judge its condition is assessment, which stays with the RN. UAP may report what they notice but cannot perform the assessment.",
+    "Evaluation of a drug's effect is a registered nurse responsibility.",
+    "Assisting a stable client with ambulation is a routine, predictable task within UAP scope. Assessment, teaching, and evaluation remain with the registered nurse.",
+    "Teaching is a registered nurse responsibility."
+   ]
+  },
+  {
+   "n": 49,
+   "situation_label": "Situation 10",
+   "scenario": "Nurse Grace supervises a senior nursing student, Student Nurse Ivy, in the OR and on the surgical ward of a hospital.",
+   "stem": "Twenty-four hours after abdominal surgery, a client has a temperature of 38.2°C, shallow respirations, and diminished breath sounds at both lung bases. Nurse Grace explains to the student that the most likely cause is:",
+   "choices": [
+    "collapse of small air sacs from poor lung expansion",
+    "infection developing in the surgical wound",
+    "an infection of the urinary tract from the catheter",
+    "a clot forming in the deep leg veins"
+   ],
+   "correct": "A",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Analyzing",
+   "rationale": "Why it is correct: Atelectasis is the most common cause of fever in the first 24–48 hours after surgery. Pain and anesthesia lead to shallow breathing, and diminished breath sounds at the bases support it.\nWhy not B: Wound infection usually appears around days 5–7, while a fever on day 1 with diminished breath sounds points to the lungs. The timing and lung findings do not fit a wound source.\nWhy not C: Urinary tract infection usually appears around days 3–5, with urinary symptoms.\nWhy not D: Deep vein thrombosis usually appears later and presents with leg findings.",
+   "why": [
+    "Atelectasis is the most common cause of fever in the first 24–48 hours after surgery. Pain and anesthesia lead to shallow breathing, and diminished breath sounds at the bases support it.",
+    "Wound infection usually appears around days 5–7, while a fever on day 1 with diminished breath sounds points to the lungs. The timing and lung findings do not fit a wound source.",
+    "Urinary tract infection usually appears around days 3–5, with urinary symptoms.",
+    "Deep vein thrombosis usually appears later and presents with leg findings."
+   ]
+  },
+  {
+   "n": 50,
+   "situation_label": "Situation 10",
+   "scenario": "Nurse Grace supervises a senior nursing student, Student Nurse Ivy, in the OR and on the surgical ward of a hospital.",
+   "stem": "The student prepares to help a client walk for the first time after surgery. Nurse Grace reminds her to first:",
+   "choices": [
+    "wait until incisional pain has completely resolved",
+    "have the client sit at the bedside with legs dangling",
+    "ask the client to stand up quickly before tiring",
+    "let the client walk alone to build confidence"
+   ],
+   "correct": "B",
+   "subject": "Medical-Surgical Nursing",
+   "bloom": "Applying",
+   "rationale": "Why it is correct: Sitting at the bedside with legs dangling for a few minutes lets the circulation adjust and helps prevent orthostatic hypotension and falls.\nWhy not A: Early ambulation proceeds once pain is controlled, not absent. Delaying ambulation raises the risk of clots, atelectasis, and ileus.\nWhy not C: Standing quickly invites orthostatic hypotension and a fall.\nWhy not D: A first ambulation is always assisted.",
+   "why": [
+    "Early ambulation proceeds once pain is controlled, not absent. Delaying ambulation raises the risk of clots, atelectasis, and ileus.",
+    "Sitting at the bedside with legs dangling for a few minutes lets the circulation adjust and helps prevent orthostatic hypotension and falls.",
+    "Standing quickly invites orthostatic hypotension and a fall.",
+    "A first ambulation is always assisted."
+   ]
+  }
+ ]
+}
