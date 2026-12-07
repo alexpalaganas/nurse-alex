@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NursesPH Voice Over</string>
+    <string name="tagline">The trusted online review in the Philippines</string>
+    <string name="saved_in">Saved in: %1$s</string>
+    <string name="my_recordings">My recordings</string>
+    <string name="empty">No recordings yet.\nTap the mic to start your first voice over.</string>
+    <string name="record">Record</string>
+    <string name="stop_save">Stop &amp; Save</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="cancel_take">Cancel</string>
+    <string name="play">Play</string>
+    <string name="share">Share</string>
+    <string name="more">More</string>
+    <string name="close">Close</string>
+</resources>

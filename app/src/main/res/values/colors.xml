@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amber">#FFAE42</color>
+    <color name="amber_dark">#B86E00</color>
+    <color name="ink">#1A1A1A</color>
+    <color name="ink_soft">#2A2A2A</color>
+    <color name="muted">#6B6B6B</color>
+    <color name="muted_light">#BDBDBD</color>
+    <color name="page">#F6F3EE</color>
+    <color name="card">#FFFFFF</color>
+    <color name="line">#E6E0D6</color>
+    <color name="rec_red">#E5484D</color>
+    <color name="pause_gray">#3A3A3A</color>
+</resources>
